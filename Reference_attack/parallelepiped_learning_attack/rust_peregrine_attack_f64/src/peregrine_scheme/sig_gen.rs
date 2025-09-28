@@ -1,6 +1,5 @@
 use num_complex::Complex;
-use rand::distributions::{Distribution, Uniform};
-use rand_distr::Binomial;
+use rand_distr::{Distribution, Uniform, Binomial};
 use rayon::prelude::*;
 use std::f64::consts::{E, PI};
 
