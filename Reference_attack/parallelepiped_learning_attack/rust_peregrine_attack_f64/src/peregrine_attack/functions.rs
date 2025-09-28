@@ -1,7 +1,7 @@
 use libm::{cos, sin};
 use nalgebra::DMatrix;
 use num_complex::Complex;
-use rand::distributions::{Distribution, Uniform};
+use rand_distr::{Distribution, Uniform};
 use rayon::prelude::*;
 use std::f64::consts::{E, PI};
 
